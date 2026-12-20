@@ -1,11 +1,11 @@
 # 👨‍💻 AmirAli HajianFar
-### Python & Django Developer | Backend Engineer
+### Full-Stack Developer | Python & Django Specialist | Software Developer
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=220&section=header&text=Amirali%20Hajianfar&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Building%20Real%20Products%20With%20Python&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=220&section=header&text=Amirali%20Hajianfar&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Building%20Real%20Products%20With%20Technology&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Python+%7C+Django+%7C+REST+API;Backend+Development+%26+Web+Applications;AI+Agents+%26+Automation;Turning+Ideas+Into+Real+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Python+%7C+Django+%7C+REST+API;Linux+%7C+Docker+%7C+Deployment;Windows+Desktop+Applications;AI+Agents+%26+Automation;Bots+%7C+Web+%7C+Mobile+Applications;Turning+Ideas+Into+Real+Products" />
 
 <br/>
 
@@ -19,7 +19,9 @@
 <img src="https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Amirali8971&label=PROFILE+VIEWS&color=0284C7&style=flat-square" />
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Amirali8971&label=PROFILE+VIEWS&color=0284C7&style=flat-square"/>
 
 </div>
 
@@ -29,20 +31,25 @@
 
 <div dir="rtl">
 
-من امیرعلی حاجیان‌فر هستم؛ برنامه‌نویس Python و Django با علاقه به ساخت محصولات واقعی و کاربردی.
+من امیرعلی حاجیان‌فر هستم؛ توسعه‌دهنده نرم‌افزار با تمرکز تخصصی بر Python و Django و علاقه‌مند به ساخت محصولات واقعی و کاربردی.
 
-تمرکز اصلی من توسعه بک‌اند، طراحی API، ساخت وب‌اپلیکیشن‌ها، ربات‌ها و ابزارهای هوشمند است.
+حوزه فعالیت من شامل توسعه وب‌اپلیکیشن‌ها، طراحی و پیاده‌سازی API، مدیریت سرورهای لینوکسی، Docker، ساخت ربات‌ها، برنامه‌های دسکتاپ ویندوز و ابزارهای هوشمند مبتنی بر هوش مصنوعی است.
 
-هدفم اینه که ایده‌ها رو به محصولاتی تبدیل کنم که واقعاً قابل استفاده باشند.
+در کنار تخصص اصلی خود، در زمینه توسعه اپلیکیشن‌های اندروید و فناوری‌های React و Next.js نیز فعالیت و تجربه دارم.
+
+هدف من تبدیل ایده‌ها به محصولات نرم‌افزاری مستقل، کاربردی و قابل توسعه است.
 
 </div>
 
-- 🐍 Core Stack: Python & Django
-- 🔌 REST API Development
-- 🗄️ Database Design & Management
-- 🤖 AI Agents & Automation
-- 🌐 Full-Stack Development
-- 🚀 Building Independent SaaS Products
+- 🐍 Python & Django Development
+- 🔌 REST API Architecture & Development
+- 🐧 Linux Server Administration
+- 🐳 Docker & Application Deployment
+- 🖥️ Windows Desktop Application Development
+- 🤖 Telegram, Bale & Rubika Bots
+- 🧠 AI Agents & Intelligent Automation
+- 📱 Android Application Development
+- 🌐 Full-Stack Web Development
 
 ---
 
@@ -50,19 +57,45 @@
 
 <div align="center">
 
-### Backend
-<img src="https://skillicons.dev/icons?i=python,django,flask" />
+### Backend Development
+<img src="https://skillicons.dev/icons?i=python,django,flask"/>
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs"/>
+
+### Mobile Development
+<img src="https://skillicons.dev/icons?i=android"/>
 
 ### Databases
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite"/>
 
-### Tools & Infrastructure
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,pycharm" />
+### DevOps & Infrastructure
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github"/>
+
+### Development Tools
+<img src="https://skillicons.dev/icons?i=pycharm,vscode"/>
 
 </div>
+
+---
+
+## 💡 Areas of Expertise
+
+| Area | Technologies & Skills |
+|---|---|
+| Backend Development | Python, Django, Flask, DRF |
+| API Development | REST API, API Architecture |
+| DevOps | Linux, Docker, Deployment |
+| Desktop Development | Windows Desktop Applications |
+| Bot Development | Telegram, Bale, Rubika |
+| Databases | PostgreSQL, MySQL, SQLite |
+| AI & Automation | AI Agents, Automation Systems |
+
+### 🌱 Additional Experience
+
+- React & Next.js
+- Android Application Development
+- HTML, CSS & JavaScript
 
 ---
 
@@ -70,16 +103,20 @@
 
 | Project | Description | Technology |
 |---|---|---|
-| 🧠 **CodeBan AI** | AI-powered assistant with chat, projects and intelligent tools | Django, Python |
-| 🛒 **Kharidaro** | E-commerce platform with user and management features | Django |
-| 🎬 **Amirali Movie** | Online movie platform with interactive cinema features | Django |
-| 🤖 **JARVIS** | AI desktop assistant with voice interaction and local models | Python |
-| 🦪 **Hajian Caviar** | Digital platform for caviar business management | Python, Django |
-| 👖 **Shalwar City** | Wholesale clothing e-commerce platform | Django |
+| 🧠 **CodeBan AI** | AI-powered development assistant with intelligent tools and project management | Python, Django, AI |
+| 🛒 **Kharidaro** | E-commerce platform and online shopping system | Django, Python |
+| 🎬 **Amirali Movie** | Online movie platform | Django, Python |
+| 🤖 **JARVIS** | AI desktop assistant with voice interaction and local AI models | Python |
+| 🦪 **Hajian Caviar** | Caviar business management application | React Native |
+| 👖 **ShalvarCity** | Wholesale clothing e-commerce platform | Django, Python |
+
+<div align="center">
 
 <a href="https://github.com/Amirali8971?tab=repositories">
 <img src="https://img.shields.io/badge/Explore%20All%20Projects-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
+
+</div>
 
 ---
 
@@ -87,15 +124,15 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Amirali8971&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Amirali8971&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirali8971&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirali8971&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Amirali8971&theme=tokyonight&hide_border=true" width="70%"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amirali8971&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
@@ -105,12 +142,13 @@
 
 ## 🎯 What I Build
 
-- 🌐 Django Web Applications
-- 🔌 RESTful APIs
-- 🤖 Telegram Bots
-- 🧠 AI-Powered Applications
-- ⚙️ Automation Systems
-- 🛒 E-Commerce Platforms
+- 🌐 Scalable Web Applications & SaaS Platforms
+- 🔌 RESTful APIs & Backend Systems
+- 🐳 Containerized Applications & Deployment Systems
+- 🖥️ Windows Desktop Applications
+- 🤖 Messaging Bots & Automation Tools
+- 🧠 AI-Powered Applications & Intelligent Agents
+- 📱 Mobile Applications
 
 ---
 
@@ -130,10 +168,14 @@
 <img src="https://img.shields.io/badge/LinkedIn-Amirali%20Hajianfar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+<a href="https://rubika.ir/amirali_AH8971">
+<img src="https://img.shields.io/badge/Rubika-Contact-3867D6?style=for-the-badge"/>
+</a>
+
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=120&section=footer" width="100%"/>
 
-**Building. Learning. Shipping. 🚀**
+**Building. Learning. Creating. Shipping. 🚀**
 
 </div>
